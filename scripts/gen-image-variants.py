@@ -1,5 +1,6 @@
 """Generate responsive .webp variants next to each raster image in public/images."""
 import os
+from pathlib import Path
 from PIL import Image
 
 WIDTHS = [480, 768, 1200, 1600]
@@ -37,7 +38,8 @@ for r, _, files in os.walk(ROOT):
                 ext = cand
         if not ext:
             continue
-        key = "/" + os.path.join(r, base + ext).split("public/", 1)[1]
+        source = Path(r) / (base + ext)
+        key = "/" + source.relative_to(Path(ROOT).parent).as_posix()
         manifest.setdefault(key, []).append(w)
 
 lines = [
@@ -47,5 +49,6 @@ lines = [
 for k in sorted(manifest):
     lines.append(f'  "{k}": [{", ".join(str(w) for w in sorted(set(manifest[k])))}],')
 lines += ["};", ""]
-open("src/lib/image-variants.generated.ts", "w").write("\n".join(lines))
+with open("src/lib/image-variants.generated.ts", "w", encoding="utf-8", newline="\n") as f:
+    f.write("\n".join(lines))
 print("manifest entries:", len(manifest))

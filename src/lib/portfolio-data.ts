@@ -515,6 +515,34 @@ export type Certification = {
 /** Source order = display order: newest first, undated last. */
 const certificationList: Certification[] = [
   {
+    id: "aws-cloud-practitioner",
+    name: "AWS Certified Cloud Practitioner",
+    issuer: "Amazon Web Services",
+    year: "2026",
+    image: "/images/certifications/aws-cloud-practitioner.png",
+  },
+  {
+    id: "nvidia-fundamentals-deep-learning",
+    name: "Fundamentals of Deep Learning",
+    issuer: "NVIDIA",
+    year: "2026",
+    image: "/images/certifications/nvidia-fundamentals-deep-learning.png",
+  },
+  {
+    id: "claude-certified-architect-foundations",
+    name: "Claude Certified Architect – Foundations",
+    issuer: "Anthropic",
+    year: "2026",
+    image: "/images/certifications/claude-certified-architect-foundations.png",
+  },
+  {
+    id: "nptel-design-thinking",
+    name: "Design Thinking – A Primer",
+    issuer: "NPTEL · IIT Madras · SWAYAM",
+    year: "2026",
+    image: "/images/certifications/nptel-design-thinking.png",
+  },
+  {
     id: "physical-ai-architecture",
     name: "Physical AI Architecture Foundations: Designing Autonomous Machines with Agentic AI",
     issuer: "LinkedIn Learning",
@@ -527,13 +555,6 @@ const certificationList: Certification[] = [
     issuer: "LinkedIn Learning · Anthropic",
     year: "2026",
     image: "/images/certifications/claude-code-in-action.png",
-  },
-  {
-    id: "nptel-design-thinking",
-    name: "Design Thinking — A Primer · Elite Silver, Top 5%",
-    issuer: "NPTEL · IIT Madras · SWAYAM",
-    year: "2026",
-    image: "/images/certifications/nptel-design-thinking.png",
   },
   {
     id: "nielit-internship",

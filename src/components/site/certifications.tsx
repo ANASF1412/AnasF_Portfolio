@@ -73,11 +73,11 @@ export function Certifications() {
             >
               {expanded ? (
                 <>
-                  Show Fewer Credentials <ChevronUp aria-hidden />
+                  Show Less <ChevronUp aria-hidden />
                 </>
               ) : (
                 <>
-                  Expand All Credentials ({remaining.length}) <ChevronDown aria-hidden />
+                  Show More Certifications <ChevronDown aria-hidden />
                 </>
               )}
             </Button>
